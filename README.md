@@ -9,3 +9,4 @@ Every problem in this repository carries a story.
 Some ideas were strong, some failed, and some didn’t work the way I expected. But each attempt taught me something valuable.
 
 Instead of perfect solutions, this repository shows my real journey — thinking, trying, failing, and improving every day.
+A collection of my algorithmic ideas — some succeeded, some failed, but all contributed to my growth as a problem solver.
